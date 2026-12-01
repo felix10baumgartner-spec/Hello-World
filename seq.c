@@ -1,14 +1,15 @@
 #include <stdio.h>
-
-int main(void)
-{
-    for (int number = 3; number <= 30; number++) {
-        printf("%d     ", number);
+ 
+int main(void) {
+   int number;      
+  printf ("\n");
+for (number = 5; number <= 30; number++) {
+        printf("%d\n", number);
     }
-
-    for (int number = 29; number >= 3; number--) {
-        printf("%d     ", number);
+    printf ("\n");
+   for (number = 35; number >= 12; number--) {
+        printf("%d\n", number);
     }
-
+   
     return 0;
 }
