@@ -1,5 +1,5 @@
 #include <stdio.h>
-//zum compelieren folgendenen befehl eingeben: gcc -std=c17 add.c -o add
+//zum compelieren folgendenen befehl eingeben: gcc add.c -o add
 int main(void) {
     int x;
     int y;
